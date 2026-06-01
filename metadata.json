@@ -1,0 +1,6 @@
+{
+  "name": "Personal Growth Manager",
+  "description": "An elegant, iOS-styled personal growth management tool integrating English learning, hobby tracking, multi-dimensional plan management, and a check-in calendar system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

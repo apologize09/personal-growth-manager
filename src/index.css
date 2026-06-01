@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Hide scrollbars globally on swiper elements */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom dark mode typography rules to ensure all major headings are pure white */
+.dark h1,
+.dark h2,
+.dark .main-title,
+.dark .primary-title-text {
+  color: #ffffff !important;
+}
