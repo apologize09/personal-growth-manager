@@ -41,7 +41,7 @@ export const translations = {
 
     // Dashboard Screen
     datesAgenda: "May 2026 Core Agenda",
-    greeting: "Rise & Align, Jenny",
+    greeting: "Rise & Align, chh",
     subGreeting: "Your today indices are looking highly consistent. Complete checks to defend streaks.",
     englishStreak: "6D English streak",
     readingStreak: "11D Reading streak",
@@ -196,7 +196,7 @@ export const translations = {
 
     // Dashboard Screen
     datesAgenda: "2026年5月27日 核心议程",
-    greeting: "清醒并专注，Jenny 珍妮",
+    greeting: "清醒并专注，chh 华",
     subGreeting: "你今天的数据表现保持高度一致，请保持良好的自律势头来捍卫你的连续打卡天数吧！",
     englishStreak: "🔥 英语打卡 6天连胜",
     readingStreak: "🔥 阅读打卡 11天连胜",
